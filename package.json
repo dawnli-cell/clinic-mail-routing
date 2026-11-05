@@ -1,0 +1,19 @@
+{
+  "name": "clinic-mail-routing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/appointment_mail_service.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/appointment_policy.test.ts"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
